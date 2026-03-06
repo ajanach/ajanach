@@ -1,0 +1,77 @@
+<h1 align="center">Hi, I'm Antonio Janach 👋</h1>
+<h3 align="center">DevOps & Cloud Engineer · Kubernetes · Terraform · Azure · ArgoCD · Linux</h3>
+
+<p align="center">
+  <a href="https://janach.cloud" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-janach.cloud-000000?style=flat-square&logo=astro&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ajanach/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-ajanach-000000?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://www.credly.com/users/antonio-janach/badges" target="_blank">
+    <img src="https://img.shields.io/badge/Credly-Certifications-000000?style=flat-square&logo=credly&logoColor=white" />
+  </a>
+</p>
+
+---
+
+### About
+
+DevOps & Cloud Engineer specialized in high availability and hybrid cloud automation. Currently at **SICK MOBILISIS d.o.o.**, designing and operating cloud-native infrastructure across Azure and on-prem environments, applying Infrastructure as Code principles to keep environments predictable, versioned, and auditable.
+
+RHCE-certified. MSc in Informatics at the University of Rijeka, with research published at **IEEE MIPRO 2025**, co-authored with Rok Piltaver.
+
+> 💡Most of my day-to-day engineering work runs on a **private GitLab instance** at SICK MOBILISIS - those contributions are not reflected in the GitHub activity graph.
+
+---
+
+### Tech Stack
+
+| Area | Tools |
+|---|---|
+| **Orchestration** | Kubernetes · Podman · Docker · ArgoCD |
+| **Automation & CI/CD** | Terraform · Ansible · GitLab CI/CD · GitHub Actions |
+| **Infrastructure** | Azure · VMware · Hyper-V · Proxmox · Linux · Windows |
+| **Observability** | Prometheus · Grafana · Loki · HashiCorp Vault |
+
+---
+
+### Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [portfolio-web-page](https://github.com/ajanach/portfolio-web-page) | Personal portfolio with interactive terminal emulator (Cmd+K) | Astro · TypeScript · Tailwind · SolidJS |
+| [comparison-of-orchestration-systems](https://github.com/ajanach/comparison-of-orchestration-systems-for-microservices-applications) | MSc thesis · AKS vs K3S benchmark · basis for IEEE MIPRO 2025 | Kubernetes · Azure · K3S |
+| [potato-disease-detection-mlops](https://github.com/ajanach/potato-disease-detection-kubernetes-terraform-mlops) | MLOps: TensorFlow Serving + FastAPI on AKS via Terraform | Kubernetes · Terraform · Python |
+| [it-tools](https://github.com/ajanach/it-tools) | Self-hosted IT-Tools at tools.janach.cloud · Cloudflare Pages CI/CD | Vue · GitHub Actions · Cloudflare |
+
+---
+
+### Research & Certifications
+
+**A Decision-Making Framework for Evaluating Orchestration Systems in Microservices Applications**
+IEEE MIPRO 2025 · Co-authored with Rok Piltaver · University of Rijeka
+
+[View on IEEE](https://ieeexplore.ieee.org/document/11131981) · [Full presentation on YouTube](https://youtu.be/DnZDIiyP8yw?si=vnZfepSsTsELauFB) · [Slides on SlideShare](https://lnkd.in/dMVkcD8d)
+
+<br/>
+
+| Badge | Certification | |
+|---|---|---|
+| **RHCE** | Red Hat Certified Engineer | [Verify](https://www.credly.com/badges/f51f0b15-782f-4302-955d-98b4b46a0d07/public_url) |
+| **RHCSA** | Red Hat Certified System Administrator | [Verify](https://www.credly.com/badges/00733b40-0d36-48cc-94b0-363368f49a2d/public_url) |
+| **AZ-900** | Microsoft Certified: Azure Fundamentals | [Verify](https://www.credly.com/badges/8982b5e9-72f2-4312-ad69-6b31375a60d6/public_url) |
+| MTA | Networking Fundamentals | [Verify](https://www.credly.com/badges/7ed2a90b-7d34-4164-9784-999563f60a62) |
+| MTA | Windows Operating System Fundamentals | [Verify](https://www.credly.com/badges/b69bd791-da70-44c6-821c-f62750d30a9b) |
+
+---
+
+<p align="center">
+  <a href="https://janach.cloud/contact">
+    <img src="https://img.shields.io/badge/Contact-janach.cloud/contact-000000?style=flat-square&logo=undertale&logoColor=white" />
+  </a>
+</p>
+
+<p align="center"><i>Infrastructure is code. Delivery is a system. Reliability is a habit.</i></p>
