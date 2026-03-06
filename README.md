@@ -2,17 +2,7 @@
 <h3 align="center">DevOps & Cloud Engineer · Kubernetes · Terraform · Azure · ArgoCD · Linux</h3>
 
 <p align="center">
-  <a href="https://janach.cloud" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-janach.cloud-000000?style=flat-square&logo=astro&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/ajanach/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-ajanach-000000?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.credly.com/users/antonio-janach/badges" target="_blank">
-    <img src="https://img.shields.io/badge/Credly-Certifications-000000?style=flat-square&logo=credly&logoColor=white" />
-  </a>
+  <a href="https://janach.cloud" target="_blank"><img src="https://img.shields.io/badge/Portfolio-janach.cloud-000000?style=flat-square&logo=astro&logoColor=white" /></a>&nbsp;<a href="https://www.linkedin.com/in/ajanach/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-ajanach-000000?style=flat-square&logo=linkedin&logoColor=white" /></a>&nbsp;<a href="https://www.credly.com/users/antonio-janach/badges" target="_blank"><img src="https://img.shields.io/badge/Credly-Certifications-000000?style=flat-square&logo=credly&logoColor=white" /></a>
 </p>
 
 ---
