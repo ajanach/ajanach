@@ -9,11 +9,11 @@
 
 ### About
 
-DevOps & Cloud Engineer specialized in high availability and hybrid cloud automation. Currently at **SICK MOBILISIS d.o.o.**, designing and operating cloud-native infrastructure across Azure and on-prem environments, applying Infrastructure as Code principles to keep environments predictable, versioned, and auditable.
+DevOps & Cloud Engineer with 4+ years of infrastructure and platform engineering experience, specialized in high availability and hybrid cloud automation. Currently at **SICK MOBILISIS d.o.o.**, designing and operating cloud-native infrastructure across Azure and on-prem environments, applying Infrastructure as Code principles to keep environments predictable, versioned, and auditable.
 
 RHCE-certified. MSc in Informatics at the University of Rijeka, with research published at **IEEE MIPRO 2025**, co-authored with Rok Piltaver.
 
-> 💡Most of my day-to-day engineering work runs on a **private GitLab instance** at SICK MOBILISIS - those contributions are not reflected in the GitHub activity graph.
+> 💡 Most of my day-to-day engineering work runs on a **private GitLab instance** at SICK MOBILISIS - those contributions are not reflected in the GitHub activity graph.
 
 ---
 
@@ -24,7 +24,7 @@ RHCE-certified. MSc in Informatics at the University of Rijeka, with research pu
 | **Orchestration** | Kubernetes · Podman · Docker · ArgoCD |
 | **Automation & CI/CD** | Terraform · Ansible · GitLab CI/CD · GitHub Actions |
 | **Infrastructure** | Azure · VMware · Hyper-V · Proxmox · Linux · Windows |
-| **Observability** | Prometheus · Grafana · Loki · HashiCorp Vault |
+| **Observability** | Prometheus · Grafana · Loki · PRTG · HashiCorp Vault |
 
 ---
 
@@ -41,7 +41,7 @@ RHCE-certified. MSc in Informatics at the University of Rijeka, with research pu
 
 ### Research & Certifications
 
-**A Decision-Making Framework for Evaluating Orchestration Systems in Microservices Applications**
+**A Decision-Making Framework for Evaluating Orchestration Systems in Microservices Applications**  
 IEEE MIPRO 2025 · Co-authored with Rok Piltaver · University of Rijeka
 
 [View on IEEE](https://ieeexplore.ieee.org/document/11131981) · [Full presentation on YouTube](https://youtu.be/DnZDIiyP8yw?si=vnZfepSsTsELauFB) · [Slides on SlideShare](https://lnkd.in/dMVkcD8d)
