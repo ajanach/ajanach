@@ -24,7 +24,7 @@ RHCE-certified. MSc in Informatics at the University of Rijeka, with research pu
 | **Orchestration** | Kubernetes · Podman · Docker · ArgoCD |
 | **Automation & CI/CD** | Terraform · Ansible · GitLab CI/CD · GitHub Actions |
 | **Infrastructure** | Azure · VMware · Hyper-V · Proxmox · Linux · Windows |
-| **Observability** | Prometheus · Grafana · Loki · PRTG · HashiCorp Vault |
+| **Observability & Security** | Prometheus · Grafana · Grafana Alloy · Loki · PRTG · HashiCorp Vault |
 
 ---
 
@@ -32,10 +32,9 @@ RHCE-certified. MSc in Informatics at the University of Rijeka, with research pu
 
 | Project | Description | Stack |
 |---|---|---|
+| [azure-aks-gitops-boilerplate](https://github.com/ajanach/azure-aks-gitops-boilerplate) | Production-ready AKS platform with Terraform, pull-based GitOps, layered security, and full observability | Kubernetes · Azure · Terraform · ArgoCD · GitLab CI/CD |
+| [homelab-hybrid-cloud-automation](https://github.com/ajanach/homelab-hybrid-cloud-automation) | Hybrid OCI and on-prem homelab running 22+ rootless Podman services over WireGuard | OCI · Podman · Terraform · Ansible · WireGuard |
 | [portfolio-web-page](https://github.com/ajanach/portfolio-web-page) | Personal portfolio with interactive terminal emulator (Cmd+K) | Astro · TypeScript · Tailwind · SolidJS |
-| [comparison-of-orchestration-systems](https://github.com/ajanach/comparison-of-orchestration-systems-for-microservices-applications) | MSc thesis · AKS vs K3S benchmark · basis for IEEE MIPRO 2025 | Kubernetes · Azure · K3S |
-| [potato-disease-detection-mlops](https://github.com/ajanach/potato-disease-detection-kubernetes-terraform-mlops) | MLOps: TensorFlow Serving + FastAPI on AKS via Terraform | Kubernetes · Terraform · Python |
-| [it-tools](https://github.com/ajanach/it-tools) | Self-hosted IT-Tools at tools.janach.cloud · Cloudflare Pages CI/CD | Vue · GitHub Actions · Cloudflare |
 
 ---
 
@@ -52,6 +51,7 @@ IEEE MIPRO 2025 · Co-authored with Rok Piltaver · University of Rijeka
 |---|---|---|
 | **RHCE** | Red Hat Certified Engineer | [Verify](https://www.credly.com/badges/f51f0b15-782f-4302-955d-98b4b46a0d07/public_url) |
 | **RHCSA** | Red Hat Certified System Administrator | [Verify](https://www.credly.com/badges/00733b40-0d36-48cc-94b0-363368f49a2d/public_url) |
+| **KCNA** | Kubernetes and Cloud Native Associate | [Verify](https://www.credly.com/badges/4ef30a38-7a8a-41cf-8aad-fac8a3ea53fb/public_url) |
 | **AZ-900** | Microsoft Certified: Azure Fundamentals | [Verify](https://www.credly.com/badges/8982b5e9-72f2-4312-ad69-6b31375a60d6/public_url) |
 | MTA | Networking Fundamentals | [Verify](https://www.credly.com/badges/7ed2a90b-7d34-4164-9784-999563f60a62) |
 | MTA | Windows Operating System Fundamentals | [Verify](https://www.credly.com/badges/b69bd791-da70-44c6-821c-f62750d30a9b) |
