@@ -9,7 +9,7 @@
 
 ### About
 
-DevOps & Cloud Engineer with 5 years of infrastructure and platform engineering experience, specialized in high availability and hybrid cloud automation. Most recently at **SICK MOBILISIS d.o.o.** (until August 2026), where I designed and operated cloud-native infrastructure across Azure and on-prem environments, applying Infrastructure as Code principles to keep environments predictable, versioned, and auditable.
+DevOps & Cloud Engineer with 4+ years of infrastructure and platform engineering experience, specialized in high availability and hybrid cloud automation. Most recently at **SICK MOBILISIS d.o.o.** (until August 2026), where I designed and operated cloud-native infrastructure across Azure and on-prem environments, applying Infrastructure as Code principles to keep environments predictable, versioned, and auditable.
 
 RHCE-certified. MSc in Informatics, University of Rijeka (2024), with research published at **IEEE MIPRO 2025**, co-authored with Rok Piltaver.
 
