@@ -9,11 +9,25 @@
 
 ### About
 
-DevOps & Cloud Engineer with 4+ years of infrastructure and platform engineering experience, specialized in high availability and hybrid cloud automation. Currently at **SICK MOBILISIS d.o.o.**, designing and operating cloud-native infrastructure across Azure and on-prem environments, applying Infrastructure as Code principles to keep environments predictable, versioned, and auditable.
+DevOps & Cloud Engineer with 5 years of infrastructure and platform engineering experience, specialized in high availability and hybrid cloud automation. Most recently at **SICK MOBILISIS d.o.o.** (until August 2026), where I designed and operated cloud-native infrastructure across Azure and on-prem environments, applying Infrastructure as Code principles to keep environments predictable, versioned, and auditable.
 
-RHCE-certified. MSc in Informatics at the University of Rijeka, with research published at **IEEE MIPRO 2025**, co-authored with Rok Piltaver.
+RHCE-certified. MSc in Informatics, University of Rijeka (2024), with research published at **IEEE MIPRO 2025**, co-authored with Rok Piltaver.
 
-> 💡 Most of my day-to-day engineering work runs on a **private GitLab instance** at SICK MOBILISIS - those contributions are not reflected in the GitHub activity graph.
+> 💡 Much of my engineering work ran on a **private GitLab instance** at SICK MOBILISIS - those contributions are not reflected in the GitHub activity graph.
+
+---
+
+### Experience
+
+| Role | Company | Period |
+|---|---|---|
+| **DevOps Engineer** | SICK MOBILISIS d.o.o. | Mar 2024 - Aug 2026 |
+| **DevOps Engineer** (Internship) | SICK MOBILISIS d.o.o. | Jul 2023 - Feb 2024 |
+| **Junior System Engineer** | Combis d.o.o. | Dec 2021 - Jun 2023 |
+| **Infrastructure & Web Engineer** | Freelance | Oct 2018 - Present |
+| **IT Instructor** | Enter Koprivnica d.o.o. | Sep 2017 - Sep 2019 |
+
+<sub>Full timeline on <a href="https://janach.cloud/about">janach.cloud/about</a></sub>
 
 ---
 
