@@ -65,6 +65,7 @@ IEEE MIPRO 2025 · Co-authored with Rok Piltaver · University of Rijeka
 |---|---|---|
 | **RHCE** | Red Hat Certified Engineer | [Verify](https://www.credly.com/badges/f51f0b15-782f-4302-955d-98b4b46a0d07/public_url) |
 | **RHCSA** | Red Hat Certified System Administrator | [Verify](https://www.credly.com/badges/00733b40-0d36-48cc-94b0-363368f49a2d/public_url) |
+| **CCAR-F** | Claude Certified Architect – Foundations | [Verify](https://www.credly.com/badges/09d3dec2-d6f2-409b-a557-9ef3c8a47dde/public_url) |
 | **KCNA** | Kubernetes and Cloud Native Associate | [Verify](https://www.credly.com/badges/4ef30a38-7a8a-41cf-8aad-fac8a3ea53fb/public_url) |
 | **AZ-900** | Microsoft Certified: Azure Fundamentals | [Verify](https://www.credly.com/badges/8982b5e9-72f2-4312-ad69-6b31375a60d6/public_url) |
 | MTA | Networking Fundamentals | [Verify](https://www.credly.com/badges/7ed2a90b-7d34-4164-9784-999563f60a62) |
